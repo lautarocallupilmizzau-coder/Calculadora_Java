@@ -39,7 +39,7 @@ El proyecto contiene:
 
 ---
 
-## 📸 Capturas (opcional)
+## 📸 Capturas 
 
 <img width="266" height="363" alt="Captura de pantalla 2026-02-09 224149" src="https://github.com/user-attachments/assets/1ea11eaa-98e9-43ba-ae1d-df135004212e" />
 
